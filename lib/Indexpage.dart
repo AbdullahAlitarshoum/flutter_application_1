@@ -1,7 +1,9 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_application_1/Accountpage.dart';
 import 'package:flutter_application_1/Homepage.dart';
 import 'package:flutter_application_1/Settingpage.dart';
+import 'package:flutter/material.dart';
+
+import 'Searchpage.dart';
 
 class Indexpage extends StatefulWidget {
   const Indexpage({super.key});
@@ -59,7 +61,4 @@ class _IndexpageState extends State<Indexpage> {
 
     );
   }
-}
-
-Searchpage() {
 }
